@@ -1,0 +1,1 @@
+JWasm emits error 'Expanded line too long' if the result of text macro or macro function expansion makes the source line larger than 600 characters.
